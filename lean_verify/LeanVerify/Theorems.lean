@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms jacquard_loom_compiler_reentrancy_blocked
+#print axioms jacquard_loom_compiler_underpaid_rejected
+#print axioms jacquard_loom_compiler_zero_owner_rejected
+#print axioms jacquard_loom_compiler_mint_preserves_cap
+#print axioms jacquard_loom_compiler_mint_conserves_supply_diff
+end LeanVerify
